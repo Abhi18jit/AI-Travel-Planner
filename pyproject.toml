@@ -1,0 +1,39 @@
+[project]
+name = "ai-travel-planner"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Abhijit Garai", email = "agabhijitgarai2001@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "airportsdata==20250909",
+    "asyncpg==0.30.0",
+    "fastapi==0.116.1",
+    "groq==0.31.0",
+    "httpx==0.28.1",
+    "langchain==0.3.27",
+    "langchain-community==0.3.29",
+    "langchain-core==0.3.76",
+    "langchain-groq==0.3.8",
+    "langgraph==0.6.7",
+    "langgraph-checkpoint-postgres==2.0.23",
+    "langsmith>=0.16.2",
+    "psycopg2-binary==2.9.10",
+    "pydantic==2.11.7",
+    "pydantic-settings==2.10.1",
+    "python-dotenv==1.1.1",
+    "requests==2.32.5",
+    "sqlalchemy==2.0.43",
+    "tavily-python==0.7.11",
+    "tiktoken==0.11.0",
+    "uvicorn==0.48.0",
+]
+
+[project.scripts]
+ai-travel-planner = "ai_travel_planner:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"

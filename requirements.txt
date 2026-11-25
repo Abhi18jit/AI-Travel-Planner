@@ -1,0 +1,69 @@
+# =========================
+# Core LangGraph Stack
+# =========================
+langgraph==0.6.7
+langchain==0.3.27
+langchain-core==0.3.76
+langchain-community==0.3.29
+
+# =========================
+# LLM Providers
+
+# Groq
+langchain-groq==0.3.8
+groq==0.31.0
+
+# =========================
+# Tavily Search
+# =========================
+tavily-python==0.7.11
+
+# =========================
+# FastAPI Backend
+# =========================
+fastapi==0.116.1
+uvicorn==0.48.0
+
+# =========================
+# Database
+# =========================
+sqlalchemy==2.0.43
+psycopg2-binary==2.9.10
+asyncpg==0.30.0
+
+# =========================
+# LangGraph Checkpointing
+# =========================
+langgraph-checkpoint-postgres==2.0.23
+
+# =========================
+# Airport Data
+# =========================
+airportsdata==20250909
+
+# =========================
+# Environment Variables
+# =========================
+python-dotenv==1.1.1
+
+# =========================
+# Validation & Settings
+# =========================
+pydantic==2.11.7
+pydantic-settings==2.10.1
+
+# =========================
+# HTTP Clients
+# =========================
+httpx==0.28.1
+requests==2.32.5
+
+# =========================
+# Token Counting
+# =========================
+tiktoken==0.11.0
+
+# =========================
+# Observability
+# =========================
+langsmith
